@@ -14,6 +14,9 @@ Instead of duplicating OpenEMR's core `collections_report.php`, this module isol
 
 ## Installation
 1. Place this directory under `interface/modules/custom_modules/oe-module-insurance-reconciliation`.
-2. Open **Modules → Manage Modules → Unregistered** in OpenEMR.
+2. Open **Modules â†’ Manage Modules â†’ Unregistered** in OpenEMR.
 3. Register, install, and enable **Insurance Reconciliation Report**.
-4. Open **Reports → Insurance → Insurance Reconciliation**.
+4. Open **Reports â†’ Insurance â†’ Insurance Reconciliation**.
+## Contributors
+- [scorpions786](https://github.com/scorpions786)
+- [Surdok](https://github.com/Surdok)

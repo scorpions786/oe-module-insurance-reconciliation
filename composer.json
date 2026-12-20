@@ -1,27 +1,37 @@
 {
-    "name": "openemr-contrib/oe-module-insurance-reconciliation",
-    "description": "OpenEMR custom module for payer-level and invoice-level insurance reconciliation with patient payment-method breakdown.",
-    "type": "openemr-module",
-    "license": "GPL-3.0-or-later",
-    "require": {
-        "php": ">=8.2"
-    },
-    "autoload": {
-        "psr-4": {
-            "OpenEMR\\Modules\\InsuranceReconciliation\\": "src/"
-        }
-    },
-    "extra": {
-        "openemr": {
-            "type": "custom-module",
-            "directory": "oe-module-insurance-reconciliation"
-        }
-    },
-    "keywords": [
-        "openemr",
-        "module",
-        "billing",
-        "insurance",
-        "reconciliation"
-    ]
+    "name":  "openemr-contrib/oe-module-insurance-reconciliation",
+    "description":  "OpenEMR custom module for payer-level and invoice-level insurance reconciliation with patient payment-method breakdown.",
+    "type":  "openemr-module",
+    "license":  "GPL-3.0-or-later",
+    "require":  {
+                    "php":  "\u003e=8.2"
+                },
+    "autoload":  {
+                     "psr-4":  {
+                                   "OpenEMR\\Modules\\InsuranceReconciliation\\":  "src/"
+                               }
+                 },
+    "extra":  {
+                  "openemr":  {
+                                  "type":  "custom-module",
+                                  "directory":  "oe-module-insurance-reconciliation"
+                              }
+              },
+    "keywords":  [
+                     "openemr",
+                     "module",
+                     "billing",
+                     "insurance",
+                     "reconciliation"
+                 ],
+    "authors":  [
+                    {
+                        "name":  "scorpions786",
+                        "homepage":  "https://github.com/scorpions786"
+                    },
+                    {
+                        "name":  "Surdok",
+                        "homepage":  "https://github.com/Surdok"
+                    }
+                ]
 }
